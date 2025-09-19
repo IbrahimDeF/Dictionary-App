@@ -1,0 +1,169 @@
+/* ------------------------------
+   Reset + Base
+------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* ------------------------------
+   Glass Card Container
+------------------------------- */
+.container {
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  background: rgba(30, 41, 59, 0.7);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.125);
+  padding: 2rem;
+  width: 650px;
+  max-width: 95%;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-6px);
+}
+
+/* ------------------------------
+   Header
+------------------------------- */
+.container h1 {
+  text-align: center;
+  margin-bottom: 1.8rem;
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #60a5fa, #34d399);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.container h1 span {
+  font-size: 2.2rem;
+}
+
+/* ------------------------------
+   Input + Button
+------------------------------- */
+.search-box {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 0.85rem 1rem;
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f8fafc;
+  transition: all 0.2s ease;
+}
+
+.search-box input:focus {
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.4);
+}
+
+.search-box button {
+  padding: 0.85rem 1.25rem;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.search-box button:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+/* ------------------------------
+   Result Card
+------------------------------- */
+.result-card {
+  display: none;
+  padding: 1.5rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 2px 6px rgba(255, 255, 255, 0.05);
+}
+
+.result-card h2 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+/* Meaning + Example */
+.meaning,
+.example {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+  color: #e5e7eb;
+}
+
+/* ------------------------------
+   Audio Button
+------------------------------- */
+.audio-btn {
+  margin-top: 1.2rem;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.audio-btn:hover {
+  background: linear-gradient(135deg, #059669, #047857);
+  transform: scale(1.05);
+}
+
+/* ------------------------------
+   Source Link
+------------------------------- */
+.result-card a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #60a5fa;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s;
+  width: fit-content;
+  display: block;
+}
+
+.result-card a:hover {
+  text-decoration: underline;
+  color: #93c5fd;
+}
